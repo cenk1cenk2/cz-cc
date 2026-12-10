@@ -192,7 +192,7 @@ importers:
         specifier: ^4.3.4
         version: 4.3.4(@inquirer/prompts@8.8.2(@types/node@26.6.11))(@types/node@26.6.11)(listr2@11.4.1)
       commitizen:
-        specifier: ^5.0.1
+        specifier: ^5.0.2
         version: 5.1.0(@types/node@26.6.11)(typescript@6.0.3)
       conventional-commit-types:
         specifier: ^3.0.0
