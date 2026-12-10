@@ -23,7 +23,7 @@
   "dependencies": {
     "@inquirer/prompts": "^8.8.1",
     "@listr2/prompt-adapter-inquirer": "^4.3.4",
-    "commitizen": "^5.0.0",
+    "commitizen": "^5.0.1",
     "conventional-commit-types": "^3.0.0",
     "find-git-root": "^1.1.0",
     "listr2": "^11.4.1"
