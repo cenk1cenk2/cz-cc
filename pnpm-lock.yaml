@@ -186,13 +186,13 @@ importers:
   .:
     dependencies:
       '@inquirer/prompts':
-        specifier: ^8.8.1
+        specifier: ^8.8.2
         version: 8.8.2(@types/node@26.6.12)
       '@listr2/prompt-adapter-inquirer':
         specifier: ^5.0.2
         version: 5.0.2(@inquirer/prompts@8.8.2(@types/node@26.6.12))(@types/node@26.6.12)(listr2@11.4.1)
       commitizen:
-        specifier: ^5.0.2
+        specifier: ^5.1.0
         version: 5.1.0(@types/node@26.6.12)(typescript@6.0.3)
       conventional-commit-types:
         specifier: ^3.0.0
