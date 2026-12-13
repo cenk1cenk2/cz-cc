@@ -214,7 +214,7 @@ importers:
         specifier: ^10.16.0
         version: 10.17.0(supports-color@7.2.0)
       prettier:
-        specifier: ^3.10.1
+        specifier: ^3.10.2
         version: 3.10.2
       tsdown:
         specifier: ^0.23.8
