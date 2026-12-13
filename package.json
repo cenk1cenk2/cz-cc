@@ -26,7 +26,7 @@
     "commitizen": "^5.0.2",
     "conventional-commit-types": "^3.0.0",
     "find-git-root": "^1.1.0",
-    "listr2": "^11.4.1"
+    "listr2": "^12.1.0"
   },
   "devDependencies": {
     "@cenk1cenk2/eslint-config": "^3.4.17",
