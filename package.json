@@ -29,7 +29,7 @@
     "listr2": "^12.1.0"
   },
   "devDependencies": {
-    "@cenk1cenk2/eslint-config": "^3.4.18",
+    "@cenk1cenk2/eslint-config": "^3.4.22",
     "@types/node": "^26.6.12",
     "eslint": "^10.17.0",
     "prettier": "^3.10.3",
