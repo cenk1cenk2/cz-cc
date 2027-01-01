@@ -192,7 +192,7 @@ importers:
         specifier: ^5.0.3
         version: 5.0.3(@inquirer/prompts@10.0.3(@types/node@26.6.12))(@types/node@26.6.12)(listr2@12.1.0)
       commitizen:
-        specifier: ^6.1.0
+        specifier: ^6.1.1
         version: 6.1.1(@types/node@26.6.12)
       conventional-commit-types:
         specifier: ^3.0.0
